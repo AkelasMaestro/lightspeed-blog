@@ -1,6 +1,9 @@
-# LightSpeed
+# LightSpeed-blog
 
-## About
+This is attempt number three to get a functional website up and running. I do not know what I am doing.
+
+
+## About the Theme (and the original readme.md info)
 
 LightSpeed A fast, simple, and privacy-respecting Jekyll theme. 
 This theme acts as a landing page / personal website with post support. This theme was primarily created to act as a 
